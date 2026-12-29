@@ -844,115 +844,16 @@ a:hover {
     line-height: 1.5;
 }
 
-.mosaic-screenshot {
-    width:100%;
-    margin-top: 32px;
-        /* padding: 64px 32px; */
-
-}
-
-/* ============================================
-   IMAGE PLACEHOLDERS
-   ============================================ */
-
-.image-placeholder {
-    margin-top: 32px;
-    border: 1px dashed var(--gray-mid);
-    padding: 64px 32px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    min-height: 300px;
-}
-
-.image-placeholder span {
-    font-family: var(--font-body);
-    font-size: 14px;
-    color: var(--gray-mid);
-    font-weight: 300;
-    letter-spacing: 0em;
-}
-
-/* ============================================
-   CLIENT PORTAL TEASER
-   ============================================ */
-
-#portal-teaser p {
-    color: var(--gray-light);
-    font-weight: 300;
-}
-
-.portal-under-construction {
-    margin-top: 32px;
-    filter:invert(1);
-    height:4em;
-
-}
-
-/* ============================================
-   CAREERS SECTION
-   ============================================ */
-
-.careers-grid {
+.mosaic-screenshots {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(2, 1fr);
     gap: 24px;
-    margin-top: 8px;
+    align-items: start;
+    margin-top: 32px;
 }
 
-.career-card {
-    border: 1px solid var(--gray-mid);
-    padding: 32px;
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-    transition: border-color var(--transition-fast);
-}
-
-.career-card:hover {
-    border-color: var(--white);
-}
-
-.career-card h3 {
-    font-size: 16px;
-    margin-bottom: 0;
-}
-
-.career-meta {
-    font-size: 13px;
-    color: var(--gray-light);
-    font-weight: 300;
-    letter-spacing: 0em;
-}
-
-.career-card p {
-    font-size: 14px;
-    color: var(--gray-light);
-    font-weight: 300;
-    line-height: 1.5;
-    flex: 1;
-}
-
-.career-cta {
-    display: inline-block;
-    font-family: var(--font-body);
-    font-size: 13px;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.05em;
-    color: var(--white);
-    border: 1px solid var(--white);
-    padding: 10px 24px;
-    margin-top: 8px;
-    text-align: center;
-    transition: background-color var(--transition-fast), color var(--transition-fast);
-}
-
-.career-cta:hover {
-    background-color: var(--white);
-    color: var(--black);
-    border-bottom: 1px solid var(--white);
+.mosaic-screenshots img {
+    width: 100%;
 }
 
 /* ============================================
@@ -1308,21 +1209,12 @@ a:hover {
         grid-template-columns: 1fr;
     }
 
-    .mosaic-screenshot {
-        width:100%;
+    .mosaic-screenshots {
+        grid-template-columns: 1fr;
+        gap: 16px;
         margin-top: 16px;
     }
 
-    .portal-under-construction {
-        height:4em;
-        margin-top: 32px;
-    }
-
-
-    /* Careers stack */
-    .careers-grid {
-        grid-template-columns: 1fr;
-    }
 
     /* Team grid */
     .profiles-section {
